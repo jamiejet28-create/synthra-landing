@@ -2,8 +2,9 @@
 
 Landing page and early-access waitlist for Drop 001 — Mirror Market Engine.
 
-- Live URL (once Pages is activated): https://jamiejet28-create.github.io/synthra-landing/
-- Waitlist URL: https://jamiejet28-create.github.io/synthra-landing/waitlist.html
+- Preferred live deploy: Download ZIP https://github.com/jamiejet28-create/synthra-landing/archive/refs/heads/main.zip and drag to https://app.netlify.com/drop (or import at vercel.com/new).
+- Alt: GitHub Pages once enabled: https://jamiejet28-create.github.io/synthra-landing/
+- Waitlist URL (after deploy): .../waitlist.html
 
 ## Project Structure
 
@@ -29,9 +30,16 @@ python3 -m http.server 8000
 ```
 Then open `http://localhost:8000` in your browser.
 
+## Preferred Deploy (Netlify / Vercel)
+
+1. Download the ZIP: https://github.com/jamiejet28-create/synthra-landing/archive/refs/heads/main.zip
+2. Drag the ZIP (or extracted folder) to https://app.netlify.com/drop
+3. Or import the repo at https://vercel.com/new
+4. After live, replace REPLACE_ME in waitlist.html with your Formspree form ID and redeploy.
+
 ## Known External Bottlenecks (Action Required)
 
-1. **GitHub Pages Source Activation**:
+1. **GitHub Pages Source Activation** (optional alt):
    GitHub Actions tokens cannot self-provision Pages without repository administration rights. The repo owner must manually enable Pages once:
    - Go to [Repository Pages Settings](https://github.com/jamiejet28-create/synthra-landing/settings/pages).
    - Under **Build and deployment > Source**, select **Deploy from a branch** (Branch: `main`, folder: `/ (root)`), or select **GitHub Actions**.
@@ -41,4 +49,3 @@ Then open `http://localhost:8000` in your browser.
    - `waitlist.html` currently targets `https://formspree.io/f/REPLACE_ME`.
    - Client submissions are safely captured in browser `localStorage` and can be exported as JSON via the **Export saved emails** button.
    - Once a Formspree form is created, replace `REPLACE_ME` in `waitlist.html` with your Formspree form ID to receive emails directly.
-
