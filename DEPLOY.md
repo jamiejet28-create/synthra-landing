@@ -1,7 +1,8 @@
 # SYNTHRA Landing — Deploy Checklist
 
 Live still 404 until transferred to Netlify/Vercel (preferred) or Pages enabled. Formspree still REPLACE_ME in waitlist.html.
-Rechecked 2026-12-02 ~8:52 AM EST: https://jamiejet28-create.github.io/synthra-landing/ remains 404.
+Rechecked 2026-12-02 ~9:22 AM EST: https://jamiejet28-create.github.io/synthra-landing/ remains 404.
+Rechecked 2026-12-02 ~8:52 AM EST: same.
 Rechecked 2026-12-02 ~8:37 AM EST: same.
 Rechecked 2026-12-01 ~9:22 AM EST: same.
 Rechecked 2026-12-01 ~9:00 AM EST: same.
