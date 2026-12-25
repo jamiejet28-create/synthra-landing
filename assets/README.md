@@ -1,0 +1,1 @@
+Assets for SYNTHRA landing. hero.jpg and product.jpg to be added.
